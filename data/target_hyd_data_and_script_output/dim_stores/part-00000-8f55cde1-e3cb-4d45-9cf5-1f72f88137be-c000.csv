@@ -1,0 +1,195 @@
+store_id,store_name,latitude,longitude,company,city,h3_index
+STORE_001,HYD-Bandlaguda,17.32266369,78.48882528,Zepto,Hyderabad,8760b5259ffffff
+STORE_002,HYD-Champapet,17.34588938,78.52279126,Zepto,Hyderabad,8760b525affffff
+STORE_003,HYD-BAIRAMALGUDA,17.33527595,78.55255546,Zepto,Hyderabad,8760b5251ffffff
+STORE_004,HYD-Vanasthalipuram,17.336359,78.571198,Zepto,Hyderabad,8760b5250ffffff
+STORE_005,HYD-Bairaghiguda,17.3570581,78.3854925,Zepto,Hyderabad,8760a25abffffff
+STORE_006,HYD-Chintalmet,17.3493007,78.4177916,Zepto,Hyderabad,8760a25aeffffff
+STORE_007,HYD-Kings colony,17.3256389,78.4500278,Zepto,Hyderabad,8760a25a0ffffff
+STORE_008,HYD-Indis Pble City,17.35383641,78.36980127,Zepto,Hyderabad,8760a258dffffff
+STORE_009,HYD-Chanchalguda,17.366977,78.492063,Zepto,Hyderabad,8760a25b5ffffff
+STORE_010,HYD-Kothapet Network New,17.3671867,78.5207456,Zepto,Hyderabad,8760b525affffff
+STORE_011,HYD-LB Nagar,17.35207396,78.5543485,Zepto,Hyderabad,8760b5253ffffff
+STORE_012,HYD-Attapur,17.36568314,78.42128094,Zepto,Hyderabad,8760a2585ffffff
+STORE_013,HYD-KOTHAPET New,17.373297,78.543314,Zepto,Hyderabad,8760b52edffffff
+STORE_014,HYD-APCO Colony,17.368778,78.576139,Zepto,Hyderabad,8760b52ecffffff
+STORE_015,HYD-Nampally,17.390136,78.4553022,Zepto,Hyderabad,8760a2586ffffff
+STORE_016,HYD-KOTHAPET NETWORK-2,17.37629936,78.5566788,Zepto,Hyderabad,8760b52ecffffff
+STORE_017,HYD-Neknampur,17.393,78.376462,Zepto,Hyderabad,8760a2588ffffff
+STORE_018,HYD-MEHDIPATNAM,17.394537,78.426308,Zepto,Hyderabad,8760a2580ffffff
+STORE_019,HYD-Gudimalkapur,17.3828056,78.43375,Zepto,Hyderabad,8760a2580ffffff
+STORE_020,HYD-HimayatNagar New,17.39430829,78.48648504,Zepto,Hyderabad,8760a25b0ffffff
+STORE_021,HYD-RAMANTHAPUR,17.3956491,78.52678736,Zepto,Hyderabad,8760b52ebffffff
+STORE_022,HYD-Kokapet,17.383792,78.341412,Zepto,Hyderabad,8760a2589ffffff
+STORE_023,HYD-Manikonda Network,17.39326289,78.35983441,Zepto,Hyderabad,8760a258bffffff
+STORE_024,HYD-MEHDIPATNAM Network 1,17.4053611,78.4071667,Zepto,Hyderabad,8760a2583ffffff
+STORE_025,HYD-Kachiguda,17.3948246,78.5003449,Zepto,Hyderabad,8760a25b6ffffff
+STORE_026,HYD-Habsiguda,17.399693,78.542595,Zepto,Hyderabad,8760b52ebffffff
+STORE_027,HYD-UPPAL,17.407021,78.569405,Zepto,Hyderabad,8760b52c5ffffff
+STORE_028,HYD-Medipalli,17.403365,78.592185,Zepto,Hyderabad,8760b52e3ffffff
+STORE_029,HYD-Manikonda New,17.40248658,78.38178394,Zepto,Hyderabad,8760a258affffff
+STORE_030,HYD-Bhola Nagar,17.40773315,78.44162204,Zepto,Hyderabad,8760a2582ffffff
+STORE_031,HYD-Domalguda,17.4074167,78.4824722,Zepto,Hyderabad,8760a25b3ffffff
+STORE_032,HYD-Ramnagar,17.40636658,78.50750374,Zepto,Hyderabad,8760a25b2ffffff
+STORE_033,HYD-Financial District,17.41181071,78.34279672,Zepto,Hyderabad,8760a24a5ffffff
+STORE_034,HYD-Manikonda Network 2,17.41368,78.377369,Zepto,Hyderabad,8760a258affffff
+STORE_035,HYD-Banjara Hills new,17.41484441,78.45113748,Zepto,Hyderabad,8760a2595ffffff
+STORE_036,HYD-JUBLEEHILLS,17.424047,78.412773,Zepto,Hyderabad,8760a259cffffff
+STORE_037,HYD-MUSHEERABAD,17.4221303,78.5012416,Zepto,Hyderabad,8760b52c9ffffff
+STORE_038,HYD-TARNAKA,17.433454,78.555628,Zepto,Hyderabad,8760b52c1ffffff
+STORE_039,HYD-Uppal Network,17.4193227,78.5720739,Zepto,Hyderabad,8760b52c5ffffff
+STORE_040,HYD-Chengicherla,17.432703,78.597353,Zepto,Hyderabad,8760b52c4ffffff
+STORE_041,HYD-Hitech City,17.4317775,78.3734138,Zepto,Hyderabad,8760a2599ffffff
+STORE_042,HYD-AMEERPET,17.43025162,78.43601941,Zepto,Hyderabad,8760a2591ffffff
+STORE_043,HYD-Begumpet Network,17.44463251,78.46286575,Zepto,Hyderabad,8760a2590ffffff
+STORE_044,HYD- BEGUMPET,17.435793,78.483413,Zepto,Hyderabad,8760a2596ffffff
+STORE_045,HYD-Mallapur,17.441291,78.563521,Zepto,Hyderabad,8760b52c1ffffff
+STORE_046,HYD-Hitech City Network,17.44529653,78.35592404,Zepto,Hyderabad,8760a24a6ffffff
+STORE_047,HYD-Kavuri Hills,17.4396869,78.3964842,Zepto,Hyderabad,8760a2598ffffff
+STORE_048,HYD-Moti Nagar Phase III,17.450874,78.422597,Zepto,Hyderabad,8760a259effffff
+STORE_049,HYD-Moosapet Network 2,17.4499448,78.45024532,Zepto,Hyderabad,8760a2593ffffff
+STORE_050,HYD-SECUNDERABAD,17.448543,78.508933,Zepto,Hyderabad,8760b52cbffffff
+STORE_051,HYD-Secunderabad Network,17.4494167,78.5314167,Zepto,Hyderabad,8760b52caffffff
+STORE_052,HYD-MADHAPUR NETWORK,17.4514128,78.3901131,Zepto,Hyderabad,8760a259bffffff
+STORE_053,HYD-Chanda Naik Nagar,17.45501576,78.3965608,Zepto,Hyderabad,8760a259affffff
+STORE_054,HYD-ECIL,17.462265,78.561768,Zepto,Hyderabad,8760b52c3ffffff
+STORE_055,HYD-Sri Ram Nagar,17.46043491,78.35278414,Zepto,Hyderabad,8760a24a2ffffff
+STORE_056,HYD-KONDAPUR NETWORK 2,17.46759483,78.36751091,Zepto,Hyderabad,8760a24b5ffffff
+STORE_057,HYD-Moosapet New,17.45930686,78.42360236,Zepto,Hyderabad,8760b196dffffff
+STORE_058,HYD-Bowenpally New,17.471487,78.48217,Zepto,Hyderabad,8760b1965ffffff
+STORE_059,HYD-Malkajgiri,17.4687763,78.545844,Zepto,Hyderabad,8760b52ddffffff
+STORE_060,HYD-KONDAPUR NEW,17.47037888,78.35928345,Zepto,Hyderabad,8760a24b5ffffff
+STORE_061,HYD-Bharat Nagar,17.4733889,78.4246389,Zepto,Hyderabad,8760b196dffffff
+STORE_062,HYD-RTC Colony,17.4745243,78.4985598,Zepto,Hyderabad,8760b1964ffffff
+STORE_063,HYD-Kukatpally new,17.48880868,78.38138731,Zepto,Hyderabad,8760a24b0ffffff
+STORE_064,HYD-KPHB Phase 6,17.4854021,78.3895281,Zepto,Hyderabad,8760a24b6ffffff
+STORE_065,HYD-Sumitra Nagar Colony,17.48913882,78.41357257,Zepto,Hyderabad,8760b1969ffffff
+STORE_066,HYD-Vivekananda nagar New,17.49343878,78.42433866,Zepto,Hyderabad,8760b1968ffffff
+STORE_067,HYD-Vinobha Nagar Colony,17.4829801,78.5417257,Zepto,Hyderabad,8760b52d9ffffff
+STORE_068,HYD_MIYAPUR,17.49290969,78.35278853,Zepto,Hyderabad,8760a24b3ffffff
+STORE_069,HYD-SUCHITRA,17.506794,78.46656,Zepto,Hyderabad,8760b1963ffffff
+STORE_070,HYD- Sainikpuri New,17.5027568,78.54592262,Zepto,Hyderabad,8760b52dbffffff
+STORE_071,HYD-DAMMAIGUDA,17.5013263,78.5877951,Zepto,Hyderabad,8760b52d3ffffff
+STORE_072,HYD-Miyapur Network,17.5042463,78.3585064,Zepto,Hyderabad,8760a24b3ffffff
+STORE_073,HYD-NIZAMPET NETWORK 2,17.5056111,78.3914722,Zepto,Hyderabad,8760a24b6ffffff
+STORE_074,HYD-Vivekanand Nagar Network,17.5060386,78.4083068,Zepto,Hyderabad,8760b196bffffff
+STORE_075,HYD-ALWAL,17.51427474,78.48976788,Zepto,Hyderabad,8760b1962ffffff
+STORE_076,HYD-Nizampet New,17.51580559,78.38155987,Zepto,Hyderabad,8760a24b2ffffff
+STORE_077,HYD-BOLARUM,17.5265278,78.5129444,Zepto,Hyderabad,8760b1975ffffff
+STORE_078,HYD-Bolaram Industrial Area,17.529276,78.357285,Zepto,Hyderabad,8760a2494ffffff
+STORE_079,HYD-Hill County,17.52218217,78.37476449,Zepto,Hyderabad,8760b1949ffffff
+STORE_080,HYD-PRAGATHI NAGAR,17.53127614,78.39400556,Zepto,Hyderabad,8760b1948ffffff
+STORE_081,HYD-Jeedimetla,17.526245,78.428032,Zepto,Hyderabad,8760b194cffffff
+STORE_082,HYD-Kompally,17.526434,78.484016,Zepto,Hyderabad,8760b1944ffffff
+STORE_083,HYD-Dulapally,17.542619,78.47593963,Zepto,Hyderabad,8760b1946ffffff
+STORE_084,HYD-Bachupally New,17.53993,78.3660868,Zepto,Hyderabad,8760a2496ffffff
+STORE_085,HYD-Mallampet,17.5585283,78.3612617,Zepto,Hyderabad,8760a2496ffffff
+STORE_086,HYD-Gundlapochampally,17.5660556,78.4802222,Zepto,Hyderabad,8760b1955ffffff
+STORE_087,Instamart,17.327657,78.545482,Swiggy,Hyderabad,8760b525cffffff
+STORE_088,Instamart,17.3321425,78.4391203,Swiggy,Hyderabad,8760a25a1ffffff
+STORE_089,Instamart,17.329996,78.568657,Swiggy,Hyderabad,8760b5251ffffff
+STORE_090,Instamart,17.347019,78.391463,Swiggy,Hyderabad,8760a25abffffff
+STORE_091,Instamart,17.353944,78.471556,Swiggy,Hyderabad,8760a25a2ffffff
+STORE_092,Instamart,17.35864735,78.51892199,Swiggy,Hyderabad,8760b525affffff
+STORE_093,Instamart,17.36236239,78.39493261,Swiggy,Hyderabad,8760a258cffffff
+STORE_094,Instamart,17.355889,78.419833,Swiggy,Hyderabad,8760a2585ffffff
+STORE_095,Instamart,17.375389,78.514694,Swiggy,Hyderabad,8760a25b4ffffff
+STORE_096,Instamart,17.3617,78.52219,Swiggy,Hyderabad,8760b525affffff
+STORE_097,Instamart,17.363103,78.557613,Swiggy,Hyderabad,8760b52edffffff
+STORE_098,Instamart,17.380417,78.429583,Swiggy,Hyderabad,8760a2580ffffff
+STORE_099,Instamart,17.377472,78.489833,Swiggy,Hyderabad,8760a25b0ffffff
+STORE_100,Instamart,17.37062406,78.54031463,Swiggy,Hyderabad,8760b52edffffff
+STORE_101,Instamart,17.387358,78.366058,Swiggy,Hyderabad,8760a2588ffffff
+STORE_102,Instamart,17.3953633,78.3373463,Swiggy,Hyderabad,8760a2416ffffff
+STORE_103,Instamart,17.39438314,78.50012587,Swiggy,Hyderabad,8760a25b6ffffff
+STORE_104,Instamart,17.40026239,78.40676476,Swiggy,Hyderabad,8760a2583ffffff
+STORE_105,Instamart,17.398398,78.450706,Swiggy,Hyderabad,8760a2586ffffff
+STORE_106,Instamart,17.391417,78.470333,Swiggy,Hyderabad,8760a25b3ffffff
+STORE_107,Instamart,17.403028,78.374722,Swiggy,Hyderabad,8760a258affffff
+STORE_108,Instamart,17.4030028,78.3891997,Swiggy,Hyderabad,8760a258effffff
+STORE_109,Instamart,17.40860659,78.44997807,Swiggy,Hyderabad,8760a2595ffffff
+STORE_110,Instamart,17.40528105,78.5439745,Swiggy,Hyderabad,8760b52ebffffff
+STORE_111,Instamart,17.401222,78.567028,Swiggy,Hyderabad,8760b52eeffffff
+STORE_112,Instamart,17.409083,78.6,Swiggy,Hyderabad,8760b52e3ffffff
+STORE_113,Instamart,17.42325,78.328844,Swiggy,Hyderabad,8760a24a1ffffff
+STORE_114,Instamart,17.40701239,78.37925541,Swiggy,Hyderabad,8760a258affffff
+STORE_115,Instamart,17.426454,78.506699,Swiggy,Hyderabad,8760b52c9ffffff
+STORE_116,Instamart,17.401995,78.503281,Swiggy,Hyderabad,8760a25b2ffffff
+STORE_117,Instamart,17.422039,78.347434,Swiggy,Hyderabad,8760a24a4ffffff
+STORE_118,Instamart,17.413194,78.377056,Swiggy,Hyderabad,8760a258affffff
+STORE_119,Instamart,17.4259923,78.4142841,Swiggy,Hyderabad,8760a259cffffff
+STORE_120,Instamart,17.428589,78.532424,Swiggy,Hyderabad,8760b52ccffffff
+STORE_121,Instamart,17.420833,78.442604,Swiggy,Hyderabad,8760a2591ffffff
+STORE_122,Instamart,17.436472,78.553167,Swiggy,Hyderabad,8760b52c1ffffff
+STORE_123,Instamart,17.446944,78.573028,Swiggy,Hyderabad,8760b52c3ffffff
+STORE_124,Instamart,17.44541,78.356194,Swiggy,Hyderabad,8760a24a6ffffff
+STORE_125,Instamart,17.438922,78.39823,Swiggy,Hyderabad,8760a2598ffffff
+STORE_126,Instamart,17.4688144,78.4808474,Swiggy,Hyderabad,8760b1965ffffff
+STORE_127,Instamart,17.461238,78.308484,Swiggy,Hyderabad,8760a2485ffffff
+STORE_128,Instamart,17.454361,78.387,Swiggy,Hyderabad,8760a259bffffff
+STORE_129,Instamart,17.43329,78.427051,Swiggy,Hyderabad,8760a259effffff
+STORE_130,Instamart,17.44925247,78.44705722,Swiggy,Hyderabad,8760a2593ffffff
+STORE_131,Instamart,17.447796,78.449524,Swiggy,Hyderabad,8760a2593ffffff
+STORE_132,Instamart,17.443639,78.46513,Swiggy,Hyderabad,8760a2590ffffff
+STORE_133,Instamart,17.449091,78.504005,Swiggy,Hyderabad,8760b52cbffffff
+STORE_134,Instamart,17.45175,78.536028,Swiggy,Hyderabad,8760b52ceffffff
+STORE_135,Instamart,17.464018,78.28669,Swiggy,Hyderabad,8760a24aaffffff
+STORE_136,Instamart,17.4635604,78.3695787,Swiggy,Hyderabad,8760a24b5ffffff
+STORE_137,Instamart,17.458318,78.432707,Swiggy,Hyderabad,8760b196dffffff
+STORE_138,Instamart,17.461389,78.558306,Swiggy,Hyderabad,8760b52c3ffffff
+STORE_139,Instamart,17.4770569,78.3051705,Swiggy,Hyderabad,8760a2480ffffff
+STORE_140,Instamart,17.468596,78.413518,Swiggy,Hyderabad,8760a259affffff
+STORE_141,Instamart,17.46447,78.345367,Swiggy,Hyderabad,8760a24a2ffffff
+STORE_142,Instamart,17.468918,78.3487325,Swiggy,Hyderabad,8760a24b1ffffff
+STORE_143,Instamart,17.480457,78.394226,Swiggy,Hyderabad,8760a24b4ffffff
+STORE_144,Instamart,17.48837406,78.38126064,Swiggy,Hyderabad,8760a24b0ffffff
+STORE_145,Instamart,17.499211,78.413856,Swiggy,Hyderabad,8760b196bffffff
+STORE_146,Instamart,17.51211688,78.46433528,Swiggy,Hyderabad,8760b1945ffffff
+STORE_147,Instamart,17.474867,78.498569,Swiggy,Hyderabad,8760b1964ffffff
+STORE_148,Instamart,17.483117,78.541729,Swiggy,Hyderabad,8760b52d9ffffff
+STORE_149,Instamart,17.498984,78.31697,Swiggy,Hyderabad,8760a2482ffffff
+STORE_150,Instamart,17.507491,78.335653,Swiggy,Hyderabad,8760a2495ffffff
+STORE_151,Instamart,17.495708,78.367612,Swiggy,Hyderabad,8760a24b0ffffff
+STORE_152,Instamart,17.512562,78.542142,Swiggy,Hyderabad,8760b52dbffffff
+STORE_153,Instamart,17.49527,78.564934,Swiggy,Hyderabad,8760b52deffffff
+STORE_154,Instamart,17.503279,78.58725,Swiggy,Hyderabad,8760b52d3ffffff
+STORE_155,Instamart,17.513169,78.479014,Swiggy,Hyderabad,8760b1963ffffff
+STORE_156,Instamart,17.52652,78.513229,Swiggy,Hyderabad,8760b1975ffffff
+STORE_157,Instamart,17.530593,78.294638,Swiggy,Hyderabad,8760a249cffffff
+STORE_158,Instamart,17.5266505,78.3694765,Swiggy,Hyderabad,8760a2494ffffff
+STORE_159,Instamart,17.515111,78.395,Swiggy,Hyderabad,8760b194dffffff
+STORE_160,Instamart,17.529721,78.324604,Swiggy,Hyderabad,8760a2491ffffff
+STORE_161,Instamart,17.538314,78.393675,Swiggy,Hyderabad,8760b1948ffffff
+STORE_162,Instamart,17.527389,78.418472,Swiggy,Hyderabad,8760b194cffffff
+STORE_163,Instamart,17.5443971,78.4926065,Swiggy,Hyderabad,8760b1946ffffff
+STORE_164,Instamart,17.547,78.363,Swiggy,Hyderabad,8760a2496ffffff
+STORE_165,Blinkit LB Nagar,17.327,78.5458,Blinkit,Hyderabad,8760b525cffffff
+STORE_166,Blinkit Kothapet,17.3492,78.552,Blinkit,Hyderabad,8760b5253ffffff
+STORE_167,Blinkit Dilsukhnagar,17.3616,78.5222,Blinkit,Hyderabad,8760b525affffff
+STORE_168,Blinkit Kachiguda,17.3832,78.5175,Blinkit,Hyderabad,8760a25b6ffffff
+STORE_169,Blinkit Himayatnagar,17.395,78.5005,Blinkit,Hyderabad,8760a25b6ffffff
+STORE_170,Blinkit Uppal,17.4079,78.55,Blinkit,Hyderabad,8760b52eaffffff
+STORE_171,Blinkit Mehdipatnam,17.393,78.4265,Blinkit,Hyderabad,8760a2580ffffff
+STORE_172,Blinkit Nampally,17.373,78.455,Blinkit,Hyderabad,8760a2584ffffff
+STORE_173,Blinkit Ameerpet,17.4145,78.449,Blinkit,Hyderabad,8760a2595ffffff
+STORE_174,Blinkit Sanjeeva Reddy Nagar,17.431,78.4372,Blinkit,Hyderabad,8760a2591ffffff
+STORE_175,Blinkit Begumpet,17.4491,78.4503,Blinkit,Hyderabad,8760a2593ffffff
+STORE_176,Blinkit Jubilee Hills,17.429,78.3999,Blinkit,Hyderabad,8760a2598ffffff
+STORE_177,Blinkit Madhapur,17.45,78.37,Blinkit,Hyderabad,8760a24a6ffffff
+STORE_178,Blinkit Hitech City,17.445,78.3559,Blinkit,Hyderabad,8760a24a6ffffff
+STORE_179,Blinkit Kondapur,17.4672,78.3675,Blinkit,Hyderabad,8760a24b5ffffff
+STORE_180,Blinkit KPHB,17.485,78.39,Blinkit,Hyderabad,8760a24b6ffffff
+STORE_181,Blinkit Moosapet,17.459,78.4236,Blinkit,Hyderabad,8760b196dffffff
+STORE_182,Blinkit Secunderabad,17.4472,78.5088,Blinkit,Hyderabad,8760b52cbffffff
+STORE_183,Blinkit Bowenpally,17.47,78.482,Blinkit,Hyderabad,8760b1965ffffff
+STORE_184,Blinkit Malkajgiri,17.4688,78.5458,Blinkit,Hyderabad,8760b52ddffffff
+STORE_185,Blinkit Sainikpuri,17.485,78.5418,Blinkit,Hyderabad,8760b52d9ffffff
+STORE_186,Blinkit Dammaiguda,17.5012,78.588,Blinkit,Hyderabad,8760b52d3ffffff
+STORE_187,Blinkit Alwal,17.51,78.463,Blinkit,Hyderabad,8760b1945ffffff
+STORE_188,Blinkit Nizampet,17.5063,78.3915,Blinkit,Hyderabad,8760a24b6ffffff
+STORE_189,Blinkit Kompally,17.5267,78.484,Blinkit,Hyderabad,8760b1944ffffff
+STORE_190,Blinkit Bachupally,17.5427,78.374,Blinkit,Hyderabad,8760a2496ffffff
+STORE_191,Blinkit Manikonda,17.365,78.3949,Blinkit,Hyderabad,8760a258cffffff
+STORE_192,Blinkit Financial District,17.411,78.3428,Blinkit,Hyderabad,8760a24a5ffffff
+STORE_193,Blinkit Gachibowli,17.4415,78.376,Blinkit,Hyderabad,8760a259bffffff
+STORE_194,Blinkit Nanakramguda,17.3838,78.3414,Blinkit,Hyderabad,8760a2589ffffff

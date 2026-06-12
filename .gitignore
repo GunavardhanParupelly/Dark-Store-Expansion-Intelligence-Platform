@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data folders
+spark_temp/
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Ignored scripts
+udated_1_centerlasied_hyd_script.py
+udated_2_centerlasied_hyd_script.py
+
+# Logs and databases
+*.log
+*.sqlite
+*.txt
+
+# IDEs and environments
+.vscode/
+.idea/
+.pytest_cache/
